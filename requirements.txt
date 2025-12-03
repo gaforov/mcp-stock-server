@@ -1,0 +1,5 @@
+# MCP Stock Query System Dependencies
+# Python 3.10+ required
+
+mcp[cli]==1.8.1
+yfinance==0.2.61
